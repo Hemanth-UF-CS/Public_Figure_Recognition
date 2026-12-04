@@ -1,3 +1,8 @@
-PyWavelets==0.5.2	
+flask
+numpy
 opencv-python==4.7.0.72
-seaborn==0.8.1
+PyWavelets
+scikit-learn
+joblib
+matplotlib
+seaborn
